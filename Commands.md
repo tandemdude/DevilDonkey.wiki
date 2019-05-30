@@ -8,6 +8,8 @@
 - (p)announce  =  Sends an announcement to the channel specified during setup
 - (p)gstart  =  Starts a giveaway in the channel specified during setup
 - (p)greroll  =  Rerolls one entry to the most recent giveaway
+- (p)uptime  =  Displays how long it has been since the bot logged in
+- (p)kill  =  Command bot owner can use to force log-out the bot
 - Welcome/Leave messages are included, select channel during setup
 
 **Note:** `(p) is a placeholder for the bot prefix`
